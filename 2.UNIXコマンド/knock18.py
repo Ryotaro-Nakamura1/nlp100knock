@@ -16,4 +16,4 @@ with open("popular-names.txt", "r") as f:
     print("回数:" + str(count) + "回 文字:" + str(character))
 
 # 以下、UNIXコマンド
-# !cut -f 1 popular-names.txt | sort | uniq
+# !cut -f 1 popular-names.txt | sort | uniq -c | sort -nr
