@@ -1,0 +1,10 @@
+0行1列目:Mary
+1行1列目:Anna
+2行1列目:Emma
+3行1列目:Elizabeth
+4行1列目:Minnie
+5行1列目:Margaret
+6行1列目:Ida
+7行1列目:Alice
+8行1列目:Bertha
+9行1列目:Sarah
