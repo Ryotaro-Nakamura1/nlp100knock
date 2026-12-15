@@ -1,0 +1,71 @@
+ 
+
+    
+
+    NUM
+
+
+
+    メロス
+    PROPN
+
+
+
+    は
+    ADP
+
+
+
+    激怒
+    VERB
+
+
+
+    し
+    AUX
+
+
+
+    た。
+    AUX
+
+
+
+    
+    
+        compound
+    
+    
+
+
+
+    
+    
+        nsubj
+    
+    
+
+
+
+    
+    
+        case
+    
+    
+
+
+
+    
+    
+        aux
+    
+    
+
+
+
+    
+    
+        aux
+    
+    
+

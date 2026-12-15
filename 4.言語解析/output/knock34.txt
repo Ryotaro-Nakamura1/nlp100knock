@@ -1,0 +1,2 @@
+主語: メロス (dep=nsubj) -> 述語候補: 激怒 (pos=VERB)
+主語: メロス (dep=nsubj) -> 述語候補: 牧人 (pos=NOUN)
